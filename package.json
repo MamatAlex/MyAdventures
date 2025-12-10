@@ -5,6 +5,7 @@
   "main": "index.html",
   "scripts": {
     "start": "echo \"Buka index.html di browser untuk melihat situs.\"",
+    "build": "rm -rf dist && mkdir -p dist && cp index.html admin.html dist/ && cp -R assets dist/assets",
     "test": "echo \"No automated tests\""
   },
   "keywords": ["school", "crud", "admin"],
