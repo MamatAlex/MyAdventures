@@ -11,8 +11,9 @@ Portal web sekolah dengan konten yang seluruhnya dapat diubah melalui admin pane
 1. Pastikan Anda berada di root repo ini.
 2. Jalankan `npm install` (tidak ada dependensi tambahan) lalu `npm run build` untuk membuat folder `dist` yang siap dipublikasikan.
 3. Di Cloudflare Pages, set **Build command** ke `npm run build` dan **Build output directory** ke `dist`.
-4. Jika menggunakan CLI, jalankan `npm run build` lalu deploy dengan `npx wrangler versions upload --assets=dist` agar direktori statis terdeteksi.
-5. Deploy akan menghasilkan situs statis sepenuhnya sehingga admin panel dan tampilan publik dapat berjalan tanpa server khusus.
+4. Jika menggunakan CLI, cukup jalankan `npx wrangler versions upload` karena `wrangler.toml` sudah menginstruksikan build otomatis ke folder `dist` sebelum mengunggah aset.
+5. Jika ingin menjalankan manual tanpa build otomatis, jalankan `npm run build` lalu deploy dengan `npx wrangler versions upload --assets=dist`.
+6. Deploy akan menghasilkan situs statis sepenuhnya sehingga admin panel dan tampilan publik dapat berjalan tanpa server khusus.
 
 ## Fitur
 - Halaman utama menampilkan hero, profil sekolah, program unggulan, berita/pengumuman, testimoni, dan kontak.
