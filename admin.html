@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Panel - SMA Nusantara</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="brand">Admin SMA Nusantara</div>
+      <div class="nav-links">
+        <a href="index.html">Lihat Situs</a>
+        <button id="logout-btn" class="button ghost" type="button">Keluar</button>
+      </div>
+    </nav>
+
+    <section id="login-panel" class="hidden">
+      <div class="login-box">
+        <h2>Masuk Admin</h2>
+        <p class="muted">Gunakan akun bawaan: admin / admin123</p>
+        <form id="login-form" class="form-grid">
+          <div>
+            <label for="username">Username</label>
+            <input id="username" name="username" required />
+          </div>
+          <div>
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" required />
+          </div>
+          <button class="button" type="submit">Masuk</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="dashboard" class="hidden">
+      <div class="container admin-layout">
+        <aside class="admin-menu">
+          <h3>Kelola Konten</h3>
+          <p class="muted">Semua perubahan tersimpan di browser (localStorage).</p>
+          <ul>
+            <li><a href="#school-panel">Profil Sekolah</a></li>
+            <li><a href="#hero-panel">Hero & Highlight</a></li>
+            <li><a href="#program-panel">Program</a></li>
+            <li><a href="#news-panel">Berita</a></li>
+            <li><a href="#testimonial-panel">Testimoni</a></li>
+          </ul>
+          <button id="reset-btn" type="button" class="button danger" style="margin-top: 1rem">Reset ke Default</button>
+        </aside>
+
+        <div>
+          <div id="school-panel" class="panel">
+            <h3>Profil Sekolah</h3>
+            <form id="school-form" class="form-grid two">
+              <div>
+                <label for="school-name">Nama Sekolah</label>
+                <input id="school-name" required />
+              </div>
+              <div>
+                <label for="school-motto">Motto</label>
+                <input id="school-motto" required />
+              </div>
+              <div>
+                <label for="school-principal">Kepala Sekolah</label>
+                <input id="school-principal" required />
+              </div>
+              <div>
+                <label for="school-address">Alamat</label>
+                <input id="school-address" required />
+              </div>
+              <div>
+                <label for="school-phone">Telepon</label>
+                <input id="school-phone" required />
+              </div>
+              <div>
+                <label for="school-email">Email</label>
+                <input id="school-email" type="email" required />
+              </div>
+              <div class="form-grid" style="grid-column: 1 / -1">
+                <label for="school-about">Tentang Sekolah</label>
+                <textarea id="school-about" required></textarea>
+              </div>
+              <button class="button success" type="submit">Simpan Profil</button>
+            </form>
+          </div>
+
+          <div id="hero-panel" class="panel">
+            <h3>Hero & Highlight</h3>
+            <form id="hero-form" class="form-grid two">
+              <div>
+                <label for="hero-title">Judul</label>
+                <input id="hero-title" required />
+              </div>
+              <div>
+                <label for="hero-subtitle">Subjudul</label>
+                <input id="hero-subtitle" required />
+              </div>
+              <div>
+                <label for="hero-cta-text">Teks Tombol</label>
+                <input id="hero-cta-text" required />
+              </div>
+              <div>
+                <label for="hero-cta-link">Link Tombol</label>
+                <input id="hero-cta-link" required />
+              </div>
+              <div class="form-grid" style="grid-column: 1 / -1">
+                <label for="hero-highlights">Highlight (format: angka|label per baris)</label>
+                <textarea id="hero-highlights" placeholder="820|Siswa Aktif&#10;75|Guru & Staf"></textarea>
+              </div>
+              <button class="button success" type="submit">Simpan Hero</button>
+            </form>
+          </div>
+
+          <div id="program-panel" class="panel">
+            <h3>Program Unggulan</h3>
+            <form id="program-form" class="form-grid two">
+              <input id="program-id" type="hidden" />
+              <div>
+                <label for="program-name">Nama Program</label>
+                <input id="program-name" required />
+              </div>
+              <div>
+                <label for="program-level">Jenjang</label>
+                <select id="program-level">
+                  <option>IPA</option>
+                  <option>IPS</option>
+                  <option>Bahasa</option>
+                  <option>Keahlian</option>
+                </select>
+              </div>
+              <div class="form-grid" style="grid-column: 1 / -1">
+                <label for="program-description">Deskripsi</label>
+                <textarea id="program-description" required></textarea>
+              </div>
+              <button class="button success" type="submit">Simpan Program</button>
+            </form>
+            <table>
+              <tbody id="programs-body"></tbody>
+            </table>
+          </div>
+
+          <div id="news-panel" class="panel">
+            <h3>Berita & Pengumuman</h3>
+            <form id="news-form" class="form-grid two">
+              <input id="news-id" type="hidden" />
+              <div>
+                <label for="news-title">Judul</label>
+                <input id="news-title" required />
+              </div>
+              <div>
+                <label for="news-date">Tanggal</label>
+                <input id="news-date" type="date" required />
+              </div>
+              <div>
+                <label for="news-category">Kategori</label>
+                <input id="news-category" required />
+              </div>
+              <div class="form-grid" style="grid-column: 1 / -1">
+                <label for="news-summary">Ringkasan</label>
+                <textarea id="news-summary" required></textarea>
+              </div>
+              <button class="button success" type="submit">Simpan Berita</button>
+            </form>
+            <table>
+              <tbody id="news-body"></tbody>
+            </table>
+          </div>
+
+          <div id="testimonial-panel" class="panel">
+            <h3>Testimoni</h3>
+            <form id="testimonial-form" class="form-grid two">
+              <input id="testimonial-id" type="hidden" />
+              <div>
+                <label for="testimonial-name">Nama</label>
+                <input id="testimonial-name" required />
+              </div>
+              <div class="form-grid" style="grid-column: 1 / -1">
+                <label for="testimonial-text">Isi Testimoni</label>
+                <textarea id="testimonial-text" required></textarea>
+              </div>
+              <button class="button success" type="submit">Simpan Testimoni</button>
+            </form>
+            <table>
+              <tbody id="testimonials-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script type="module" src="assets/js/admin.js"></script>
+  </body>
+</html>

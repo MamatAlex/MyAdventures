@@ -1,2 +1,13 @@
 # MyAdventures
-https://roadmap.sh/projects/basic-html-website
+
+Portal web sekolah dengan konten yang seluruhnya dapat diubah melalui admin panel berbasis CRUD di browser (localStorage). Tidak memerlukan server tambahan atau instalasi paket karena semua logika berjalan di sisi klien.
+
+## Cara menjalankan
+1. Buka `index.html` langsung di browser untuk melihat tampilan publik.
+2. Masuk ke `admin.html` untuk mengubah konten. Gunakan kredensial bawaan **admin / admin123**.
+3. Semua perubahan tersimpan di `localStorage` browser. Tombol **Reset ke Default** mengembalikan data bawaan.
+
+## Fitur
+- Halaman utama menampilkan hero, profil sekolah, program unggulan, berita/pengumuman, testimoni, dan kontak.
+- Admin panel menyediakan formulir CRUD untuk profil sekolah, hero & highlight, daftar program, berita/pengumuman, serta testimoni.
+- Setiap pembaruan langsung tercermin di halaman publik setelah memuat ulang.

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portal Sekolah - SMA Nusantara</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="brand">SMA Nusantara</div>
+      <div class="nav-links">
+        <a href="#profil">Profil</a>
+        <a href="#program">Program</a>
+        <a href="#berita">Berita</a>
+        <a href="#testimoni">Testimoni</a>
+        <a class="button ghost" href="admin.html">Admin Panel</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="tag">Sekolah Unggulan</span>
+          <h1 id="hero-title">Sekolah Nusantara</h1>
+          <p id="hero-subtitle" class="lead">
+            Sekolah yang membangun karakter, kreativitas, dan kemandirian.
+          </p>
+          <div class="hero-actions">
+            <a class="button" id="hero-cta" href="#kontak">Daftar Sekarang</a>
+          </div>
+          <div id="hero-stats" class="stats"></div>
+        </div>
+        <div class="card">
+          <h3 id="school-name-display">SMA Nusantara</h3>
+          <p id="school-motto" class="muted">Cerdas, Berkarakter, Berprestasi</p>
+          <div class="alert">
+            <strong>Kepala Sekolah</strong>
+            <div id="principal-name">Ibu Rani Kartika, M.Pd</div>
+          </div>
+          <p id="school-about"></p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="profil">
+        <div class="container">
+          <div class="section-title">
+            <h2>Profil Sekolah</h2>
+            <span class="badge">Update dari Admin</span>
+          </div>
+          <div class="grid-3">
+            <article class="card">
+              <h3>Visi & Misi</h3>
+              <p>
+                Menjadi sekolah unggulan yang mencetak generasi berakhlak mulia, kritis, dan peduli
+                lingkungan.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Fasilitas</h3>
+              <p>
+                Ruang kelas multimedia, laboratorium sains, perpustakaan digital, studio kreatif, dan
+                lapangan olahraga modern.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Budaya Sekolah</h3>
+              <p>
+                Berbasis proyek, kolaboratif, dan mengedepankan kepemimpinan siswa melalui organisasi
+                dan karya nyata.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="program">
+        <div class="container">
+          <div class="section-title">
+            <h2>Program Unggulan</h2>
+            <a class="badge" href="admin.html#program-panel">Kelola via Admin</a>
+          </div>
+          <div id="program-list" class="grid-3"></div>
+        </div>
+      </section>
+
+      <section id="berita">
+        <div class="container">
+          <div class="section-title">
+            <h2>Berita & Pengumuman</h2>
+            <a class="badge" href="admin.html#news-panel">Kelola</a>
+          </div>
+          <div id="news-list" class="grid-3"></div>
+        </div>
+      </section>
+
+      <section id="testimoni">
+        <div class="container">
+          <div class="section-title">
+            <h2>Suara Siswa & Alumni</h2>
+            <a class="badge" href="admin.html#testimonial-panel">Ubah</a>
+          </div>
+          <div id="testimonial-list" class="grid-3"></div>
+        </div>
+      </section>
+
+      <section id="kontak" class="footer">
+        <div class="container">
+          <div class="section-title">
+            <h2 id="contact-banner">Hubungi Kami</h2>
+          </div>
+          <div class="grid-3">
+            <div>
+              <h3>Alamat</h3>
+              <p id="address"></p>
+            </div>
+            <div>
+              <h3>Kontak</h3>
+              <p>Telp: <span id="phone"></span></p>
+              <p>Email: <span id="email"></span></p>
+            </div>
+            <div>
+              <h3>Portal Admin</h3>
+              <p>Seluruh konten dapat diubah lewat admin panel.</p>
+              <a class="button ghost" href="admin.html">Masuk Admin</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="assets/js/public.js"></script>
+  </body>
+</html>
